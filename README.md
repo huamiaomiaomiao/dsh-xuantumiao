@@ -9,7 +9,7 @@
 - 模型接口可替换、可切换：本地 Ollama 模型、云端 OpenAI 兼容 API 与自建 HTTP 分析器都支持；本地和云端配置同时保存，可按需要切换。
 - 评价体系透明：三阶九维、五个权重方案、加权分与一票否决门槛都由插件计算。
 
-![选图喵工作流示意：素材经过筛选，被分进不同文件夹](docs/preview.svg)
+![选图喵筛选台：本地模型、评价方案与筛选结果](docs/screenshot.webp)
 
 更多文档：[评价体系](docs/EVALUATION.md) · [模型接口与协议](docs/AI-INTERFACE.md)
 
