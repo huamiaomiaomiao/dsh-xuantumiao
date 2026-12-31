@@ -9,7 +9,7 @@
 - 模型接口可替换、可切换：本地 Ollama 模型、云端 OpenAI 兼容 API 与自建 HTTP 分析器都支持；本地和云端配置同时保存，可按需要切换。
 - 评价体系透明：三阶九维、五个权重方案、加权分与一票否决门槛都由插件计算。
 
-![选图喵筛选台：本地模型、评价方案与筛选结果](docs/screenshot.webp)
+![选图喵筛选台：测试4 的 129 张 ARW 筛选结果](docs/screenshot.webp)
 
 更多文档：[评价体系](docs/EVALUATION.md) · [模型接口与协议](docs/AI-INTERFACE.md)
 
@@ -41,6 +41,27 @@
 | Agent 工具 | `xuantumiao_scan`、`xuantumiao_analyze`、`xuantumiao_sessions`、`xuantumiao_list`、`xuantumiao_decide`、`xuantumiao_export` |
 | 隐私 | API 密钥只存在本机；自动筛选只发校验后的 1280px JPEG 预览，原片不上传；删除场次只删记录与预览缓存 |
 | 界面 | 中性摄影工作台风格：无渐变/毛玻璃/胶囊按钮；首页、模型设置与筛选台均以清晰的分区和细边框组织 |
+
+## 本次实测
+
+2026-12-31，用本机 Ollama 的 `qwen3-vl:8b-instruct-q4_K_M` 对场次「测试4 最后提交」的 129 张 ARW 原片完成完整流程。实际采用「人像」评价方案，先做相似分组，再进行九维评价：
+
+- **129 / 129** 张完成九维评价，0 张未评；
+- **56 张精选候选、71 张待定、2 张淘汰**；
+- **30 个相似组、29 条组内推荐**；
+- **0 次人工改判**；本次结论由模型评分与插件规则直接得出。
+
+## 界面
+
+模型设置页：
+
+![选图喵模型设置页：本地 Ollama、qwen3-vl 与默认评价方案](docs/model-settings.webp)
+
+评价体系页：
+
+![选图喵评价体系页：九维、五套权重与四项一票否决门槛](docs/rubric.webp)
+
+以上截图右上角的本地路径已打码。
 
 ## 使用
 
