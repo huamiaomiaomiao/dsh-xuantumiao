@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+
+# 本机私人数据与凭据，永远不要提交
+.xuantumiao/
+settings.json
+screenshots/

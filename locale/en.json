@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "选图喵",
+    "description": "Imports photos and videos from a camera card or folder, optionally exporting originals to a working folder, then uses a replaceable vision model to cull images with a three-layer, nine-dimension rubric (focus, exposure, color, technical defects, composition, light, subject and moment, story, originality). Verdicts combine weighted scores with hard gates for missed focus, exposure and closed eyes; manual calls override them. Picked originals can be copied into folders grouped by composition, tone, color, light, genre or verdict. Keeps a local Ollama vision model and a cloud OpenAI-compatible API configured side by side and switches between them, also supports a custom HTTP analyzer implementing xuantumiao-analyzer-v1, and exposes the workflow to the agent as xuantumiao_scan, xuantumiao_analyze, xuantumiao_sessions, xuantumiao_list, xuantumiao_decide and xuantumiao_export. Open it from the 选图喵 panel in the sidebar. Automatic culling sends JPEG previews of at most 1280px to the configured endpoint and never uploads originals; the API key stays in ~/.dsh/xuantumiao/settings.json. The plugin targets macOS. Videos are not automatically scored, RAW and HEIC previews rely on macOS ImageIO (falling back to an embedded JPEG when needed), and sidecar files are not copied. Turning the plugin off removes the panel and tools but leaves exported files and the plugin's local data in place.",
+    "detail": "docs/DETAIL.md"
+  }
+}

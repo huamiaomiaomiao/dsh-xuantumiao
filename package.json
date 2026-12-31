@@ -1,0 +1,49 @@
+{
+  "name": "dsh-xuantumiao",
+  "version": "0.5.0",
+  "private": true,
+  "description": "选图喵: export originals, AI-cull photos locally with Ollama or through a cloud OpenAI-compatible API using a three-layer nine-dimension rubric, then export picks grouped for post-processing.",
+  "type": "module",
+  "main": "index.js",
+  "os": [
+    "darwin"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "photography",
+    "photo-culling",
+    "ai"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "选图喵",
+    "description": "选图喵：从相机卡或素材文件夹导入照片和视频（可先把原片复制到工作文件夹），再用可替换的视觉模型按“三阶九维”评价体系（对焦、曝光、色彩、技术瑕疵、构图、光线、主体与瞬间、叙事与情感、原创性）初选。结论由加权分与硬门槛共同决定——脱焦、曝光失败或人物闭眼会直接淘汰，人工留弃可覆盖模型结论。精选原片可按构图、影调、色彩、光线、题材或结论分组复制。可同时保存本地 Ollama 视觉模型与云端 API 配置并一键切换，也支持任意 OpenAI 兼容视觉聊天接口和实现 xuantumiao-analyzer-v1 的自定义 HTTP 分析器；对话中的 Agent 也可调用 xuantumiao_scan、xuantumiao_analyze、xuantumiao_sessions、xuantumiao_list、xuantumiao_decide 和 xuantumiao_export。在侧栏「选图喵」打开。自动筛选只会把最长边不超过 1280 像素的 JPEG 预览发送到所配置的接口，原片不会上传；API 密钥保存在本机 ~/.dsh/xuantumiao/settings.json（权限 600）。限制：插件面向 macOS；视频不参与自动评分；RAW 与 HEIC 预览依赖 macOS 的 sips（失败时尝试提取内嵌 JPEG）；不复制 XMP 等附属文件；停用插件只移除面板与工具，不删除导出文件或插件本地数据。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
